@@ -3,8 +3,8 @@
 import os
 
 EXCUSE = (
-    "The cookies at the last house were still warm, "
-    "so I rushed off and left your guitar with a labrador."
+    "I dropped your gift down the wrong chimney, and the family in there "
+    "is calling it a miracle, which it sort of is."
 )
 
 OUTPUT = "/output/entry.txt"
